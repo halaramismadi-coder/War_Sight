@@ -7,7 +7,7 @@
 
 ---
 
-## 🚀 Core Features
+## 🚀 Core Features.
 
 - **🎯 Precision OBB Detection**: Detects 14 military classes with rotation-aware bounding boxes for superior accuracy in aerial and satellite perspectives.
 - **🧠 Explainable AI (XAI)**: Integrated **Grad-CAM (Spatial Loss Version)** to visualize model decision-making and feature importance.
